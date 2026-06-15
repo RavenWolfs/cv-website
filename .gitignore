@@ -1,0 +1,13 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Dependencies / build (not used, but future-proof)
+node_modules/
+.vercel
+.cache/
+dist/
+
+# Local server temp
+.serve/

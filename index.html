@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M. Imaduddin Al Farobi — Portfolio</title>
+  <meta name="description" content="Personal portfolio of M. Imaduddin Al Farobi — Information Systems student at Universitas Gunadarma. Skills, certificates, and projects." />
+  <meta name="author" content="M. Imaduddin Al Farobi" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="M. Imaduddin Al Farobi — Portfolio" />
+  <meta property="og:description" content="Information Systems student at Universitas Gunadarma. Skills, certificates, and projects." />
+  <meta property="og:image" content="assets/profile.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ===== Navbar ===== -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav__brand" aria-label="Home">
+      <span class="asterisk" aria-hidden="true">✲</span>
+      <span class="nav__brand-text">M. Imaduddin</span>
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="#about" data-i18n="nav_about">Tentang</a>
+      <a href="#skills" data-i18n="nav_skills">Keahlian</a>
+      <a href="#certs" data-i18n="nav_certs">Sertifikat</a>
+      <a href="#projects" data-i18n="nav_projects">Projek</a>
+      <a href="#contact" data-i18n="nav_contact">Kontak</a>
+    </nav>
+
+    <div class="nav__actions">
+      <button id="langToggle" class="lang-toggle" aria-label="Switch language">
+        <span class="lang-toggle__opt is-active" data-lang="id">ID</span>
+        <span class="lang-toggle__sep">/</span>
+        <span class="lang-toggle__opt" data-lang="en">EN</span>
+      </button>
+      <button id="menuToggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="assets/hero-bg.jpg" alt="" loading="eager" />
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="hero__inner">
+        <p class="hero__eyebrow">
+          <span class="asterisk asterisk--sm" aria-hidden="true">✲</span>
+          <span data-i18n="hero_eyebrow">Portofolio</span>
+        </p>
+        <h1 class="hero__title">M. IMADUDDIN<br />AL FAROBI</h1>
+        <p class="hero__role" data-i18n="hero_role">
+          Mahasiswa Sistem Informasi · Universitas Gunadarma
+        </p>
+        <div class="hero__cta">
+          <a href="#contact" class="btn btn--primary" data-i18n="hero_cta_contact">Hubungi Saya</a>
+          <a href="https://github.com/RavenWolfs" target="_blank" rel="noopener" class="btn btn--ghost">GitHub ↗</a>
+        </div>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="Scroll down">
+        <span data-i18n="hero_scroll">Gulir</span>
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section about" id="about">
+      <div class="section__head">
+        <span class="section__num">01</span>
+        <h2 class="section__title" data-i18n="about_title">Tentang Saya</h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__photo">
+          <img src="assets/profile.jpg" alt="M. Imaduddin Al Farobi" loading="lazy" />
+          <span class="asterisk asterisk--float" aria-hidden="true">✲</span>
+        </div>
+        <div class="about__body">
+          <p class="about__lead" data-i18n="about_lead">
+            Halo! Saya M. Imaduddin Al Farobi.
+          </p>
+          <p data-i18n="about_p1">
+            Saya seorang mahasiswa Sistem Informasi tingkat 3 di Universitas Gunadarma.
+            Saya antusias dalam pengembangan web, basis data, dan analisis data —
+            serta senang mengubah ide menjadi solusi nyata.
+          </p>
+          <ul class="about__facts">
+            <li><span class="about__facts-k" data-i18n="about_fact_edu_k">Pendidikan</span><span data-i18n="about_fact_edu_v">S1 Sistem Informasi, Universitas Gunadarma</span></li>
+            <li><span class="about__facts-k" data-i18n="about_fact_focus_k">Fokus</span><span data-i18n="about_fact_focus_v">Web Development · Data · Problem Solving</span></li>
+            <li><span class="about__facts-k" data-i18n="about_fact_loc_k">Lokasi</span><span data-i18n="about_fact_loc_v">Jakarta, Indonesia</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Strengths & Skills ===== -->
+    <section class="section skills" id="skills">
+      <div class="section__head">
+        <span class="section__num">02</span>
+        <h2 class="section__title" data-i18n="skills_title">Kelebihan &amp; Kemampuan</h2>
+      </div>
+      <div class="skills__grid">
+        <div class="skills__col">
+          <h3 class="skills__subtitle" data-i18n="skills_strengths">Kelebihan</h3>
+          <div class="chips">
+            <span class="chip" data-i18n="strength_discipline">Disiplin</span>
+            <span class="chip" data-i18n="strength_communicative">Komunikatif</span>
+            <span class="chip" data-i18n="strength_problem">Problem Solving</span>
+            <span class="chip" data-i18n="strength_creative">Kreatif</span>
+            <span class="chip" data-i18n="strength_flexible">Fleksibel</span>
+            <span class="chip" data-i18n="strength_responsible">Tanggung Jawab Tinggi</span>
+          </div>
+        </div>
+        <div class="skills__col">
+          <h3 class="skills__subtitle" data-i18n="skills_abilities">Kemampuan</h3>
+          <ul class="bars">
+            <li class="bar"><span class="bar__label">Microsoft Office</span><span class="bar__track"><span class="bar__fill" style="--v:85%"></span></span></li>
+            <li class="bar"><span class="bar__label">Power BI</span><span class="bar__track"><span class="bar__fill" style="--v:70%"></span></span></li>
+            <li class="bar"><span class="bar__label">HTML &amp; CSS</span><span class="bar__track"><span class="bar__fill" style="--v:80%"></span></span></li>
+            <li class="bar"><span class="bar__label">Java</span><span class="bar__track"><span class="bar__fill" style="--v:65%"></span></span></li>
+            <li class="bar"><span class="bar__label">MySQL</span><span class="bar__track"><span class="bar__fill" style="--v:72%"></span></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Certificates ===== -->
+    <section class="section certs" id="certs">
+      <div class="section__head">
+        <span class="section__num">03</span>
+        <h2 class="section__title" data-i18n="certs_title">Sertifikat</h2>
+      </div>
+      <div class="certs__grid">
+        <article class="cert-card">
+          <div class="cert-card__top">
+            <span class="asterisk asterisk--sm" aria-hidden="true">✲</span>
+            <span class="cert-card__date">15 Agt 2025</span>
+          </div>
+          <h3 class="cert-card__title" data-i18n="cert1_title">Dasar Bahasa Pemrograman JavaScript</h3>
+          <p class="cert-card__issuer">Universitas Gunadarma</p>
+          <p class="cert-card__desc" data-i18n="cert1_desc">JavaScript Programming Language Fundamental — sertifikat pelatihan.</p>
+        </article>
+        <article class="cert-card">
+          <div class="cert-card__top">
+            <span class="asterisk asterisk--sm" aria-hidden="true">✲</span>
+            <span class="cert-card__date">14 Mar 2025</span>
+          </div>
+          <h3 class="cert-card__title" data-i18n="cert2_title">Workshop AI-Powered Learning 1</h3>
+          <p class="cert-card__issuer">Universitas Gunadarma</p>
+          <p class="cert-card__desc" data-i18n="cert2_desc">Creative Problem Solving dengan Generative AI: Solusi Cerdas untuk Tugas dan Proyek Kuliah.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="section projects" id="projects">
+      <div class="section__head">
+        <span class="section__num">04</span>
+        <h2 class="section__title" data-i18n="projects_title">Tentang Projek Saya</h2>
+      </div>
+      <article class="project">
+        <div class="project__media">
+          <span class="project__badge">01</span>
+          <div class="project__mock" aria-hidden="true">
+            <div class="project__mock-bar"><span></span><span></span><span></span></div>
+            <div class="project__mock-body">
+              <span class="asterisk" style="font-size:3rem">✲</span>
+              <p>Racikan Kopi</p>
+            </div>
+          </div>
+        </div>
+        <div class="project__body">
+          <h3 class="project__title">Racikan Kopi</h3>
+          <p class="project__type" data-i18n="project1_type">Website Coffee Shop · Tim</p>
+          <p data-i18n="project1_desc">
+            Saya dan tim membangun sebuah website untuk coffee shop di daerah Jakarta.
+            Website ini dibuat dengan HTML, CSS, dan Java, serta terhubung ke basis data
+            SQL untuk menangani bagian pemesanan.
+          </p>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Java</span>
+            <span class="tag">MySQL</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section contact" id="contact">
+      <div class="section__head">
+        <span class="section__num">05</span>
+        <h2 class="section__title" data-i18n="contact_title">Kontak Saya</h2>
+      </div>
+      <p class="contact__lead" data-i18n="contact_lead">
+        Tertarik bekerja sama atau sekadar menyapa? Mari terhubung.
+      </p>
+      <div class="contact__grid">
+        <a class="contact-card" href="mailto:imaduddinrobi@gmail.com">
+          <span class="contact-card__k">Email</span>
+          <span class="contact-card__v">imaduddinrobi@gmail.com</span>
+        </a>
+        <a class="contact-card" href="tel:+6208871137689">
+          <span class="contact-card__k" data-i18n="contact_phone">Telepon</span>
+          <span class="contact-card__v">0887 1137 689</span>
+        </a>
+        <a class="contact-card" href="https://github.com/RavenWolfs" target="_blank" rel="noopener">
+          <span class="contact-card__k">GitHub</span>
+          <span class="contact-card__v">github.com/RavenWolfs ↗</span>
+        </a>
+        <a class="contact-card" href="#" data-link="linkedin" target="_blank" rel="noopener">
+          <span class="contact-card__k">LinkedIn</span>
+          <span class="contact-card__v" data-i18n="contact_linkedin">Tambahkan URL LinkedIn Anda</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="asterisk asterisk--sm" aria-hidden="true">✲</span>
+    <p>© <span id="year"></span> M. Imaduddin Al Farobi</p>
+    <p class="footer__made" data-i18n="footer_made">Dibuat dengan HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
