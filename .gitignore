@@ -11,3 +11,5 @@ dist/
 
 # Local server temp
 .serve/
+
+.vercel
