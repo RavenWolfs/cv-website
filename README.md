@@ -3,7 +3,7 @@
 A bilingual (Indonesian / English) personal CV & portfolio website built from my
 portfolio PDF. Dark theme with an orange accent, fully responsive, no build step.
 
-**Live site:** _add your Vercel URL here after deploying_
+**Live site:** <https://cv-website-virid.vercel.app>
 
 ## Tech
 - Plain **HTML + CSS + JavaScript** (no framework, no build)
